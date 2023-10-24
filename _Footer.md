@@ -1,3 +1,1 @@
-### ====================================
-### Desenvolvido por Giuliano C Oliveira
-### ==================================== 
+### _Desenvolvido por Giuliano C Oliveira_
